@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>الشريك الأدبي – مقهى ديسكفري</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav class="nav" id="gnav">
+    <img src="img/logo.png" alt="مقهى ديسكفري" class="nav-logo"
+         onerror="this.style.display='none';document.getElementById('nfb').style.display='block'"/>
+    <span class="nav-logo-fb" id="nfb"></span>
+    <div class="nav-links">
+      <a href="#about">عن المقهى</a>
+      <a href="#literary">الشريك الأدبي</a>
+      <a href="#events">الفعاليات</a>
+      <a href="#impact">الأثر</a>
+      <a href="#initiatives">المبادرات</a>
+      <a href="#partners">الشراكات</a>
+    </div>
+    <button class="hbg" id="hbg" onclick="toggleMob()" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="mnav" id="mnav">
+      <a href="#about"       onclick="closeMob()">عن المقهى</a>
+      <a href="#literary"    onclick="closeMob()">الشريك الأدبي</a>
+      <a href="#events"      onclick="closeMob()">الفعاليات</a>
+      <a href="#impact"      onclick="closeMob()">الأثر</a>
+      <a href="#initiatives" onclick="closeMob()">المبادرات</a>
+      <a href="#partners"    onclick="closeMob()">الشراكات</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="ssstwitter.com_1776524130127 .mp4" type="video/mp4"/>
+    </video>
+    <div class="hero-ov"></div>
+    <div class="hero-body">
+      <h1 class="hero-h1">مقهى ديسكفري</h1>
+      <p class="hero-p">
+        فضاء يجمع بين القهوة والإبداع والثقافة والفنون — حيث تلتقي الأفكار وتنبض الحياة.
+        منذ عام 2022 ونحن نبني مع زوارنا تجربة ثرية تمزج بين اللحظة الراهنة والأثر المستدام،
+        لأن كل كوب هنا يحمل قصة تستحق أن تُروى.
+      </p>
+      <a href="#about" class="btn-hero" id="heroBtn">اكتشف أكثر</a>
+    </div>
+    <a class="s-arrow" href="#about">
+      <div class="s-arrow-c"><i class="fa-solid fa-chevron-down"></i></div>
+    </a>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="about-g">
+        <div>
+          <span class="sec-tag">عن مقهى ديسكفري</span>
+          <h2 class="about-ttl">فضاء ثقافي يجمع<br/>الكتاب والقهوة</h2>
+          <div class="about-txt">
+            <p>مقهى ديسكفري وجهة إبداعية متكاملة تمزج بين ثقافة القهوة والأدب والفنون والابتكار. نؤمن بأن الإبداع لا يُحدّ بمكان، وأن أجمل الأفكار تولد حين تجتمع العقول حول طاولة دافئة.</p>
+            <p>منذ عام 2022 والمقهى يُشكّل منصةً ثقافيةً حيّة تحتضن الكتّاب والفنانين والمبتكرين، ويُجسّد نموذجاً يُثبت أن الثقافة والفنون والإبداع هي صميم الحياة اليومية لا هامشها.</p>
+          </div>
+          <div class="about-stats">
+            <div class="a-stat">
+              <span class="a-stat-n" data-target="3" data-plus="">0</span>
+              <div class="a-stat-l">سنوات  ضمن الشريك الأدبي</div>
+            </div>
+            <div class="a-stat">
+              <span class="a-stat-n" data-target="300" data-plus="+">0</span>
+              <div class="a-stat-l">فعاليةومساهمة ثقافية</div>
+            </div>
+            <div class="a-stat">
+              <span class="a-stat-n" data-target="5000" data-plus="+">0</span>
+              <div class="a-stat-l">زائر</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-img">
+          <img src="img/Gemini_Generated_Image_bynbw1bynbw1bynb.png" alt="مقهى ديسكفري"
+               onerror="this.parentElement.style.background='var(--bw)'"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="literary">
+    <div class="wrap">
+      <div class="lit-grid">
+        <div class="lit-logo-col">
+          <img src="img/60182edd-a5fb-41f4-9fbd-42c23f81a2f2.png" alt="شعار الشريك الأدبي"/>
+        </div>
+        <div class="lit-text-col">
+          <span class="sec-tag lit-tag">عن الشريك الأدبي</span>
+          <h2 class="lit-title">مبادرة الشريك الأدبي</h2>
+          <div class="lit-line"></div>
+          <p class="lit-t">مبادرة وطنية أطلقتها هيئة الأدب والنشر والترجمة، تسعى إلى بناء شراكات أدبية فاعلة تعزّز حضور الأدب في المجتمع، من خلال تحويل المقاهي إلى منصات ثقافية حيّة تحتفي بالكلمة وتحتضن الحوار.</p>
+          <p class="lit-t">يُمثّل مقهى ديسكفري إحدى هذه المنصات المعتمدة، مُسهماً في تعزيز الوعي الثقافي ودعم المبدعين المحليين، ومدّ الجسور بين المؤلف السعودي وشريحة أوسع من القراء — لأن الثقافة أسلوب حياة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <h2 class="sec-title">مشاركاتنا السنوية</h2>
+      <div class="sec-line"></div>
+      <p class="sec-sub">الفعاليات في إطار مبادرة الشريك الأدبي</p>
+      <div class="ev-ctrl">
+        <div class="year-pills">
+          <button class="y-btn on" onclick="showYear('2024',this)">2024</button>
+          <button class="y-btn"    onclick="showYear('2025',this)">2025</button>
+          <button class="y-btn"    onclick="showYear('2026',this)">2026</button>
+        </div>
+      </div>
+      <div id="yearPanels"></div>
+    </div>
+  </section>
+
+  <section id="impact">
+    <div class="wrap">
+      <h2 class="sec-title">أثرنا في المجتمع</h2>
+      <div class="sec-line"></div>
+      <p class="sec-sub">ما نصنعه في مقهى ديسكفري يمتد أبعد من الكوب</p>
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="impact-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+          <p class="impact-text">نُقرّب الأدب من الناس بجعل المقهى منصةً ثقافية في متناول الجميع، فتصبح القراءة جزءاً من الروتين اليومي.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon"><i class="fa-solid fa-people-group"></i></div>
+          <p class="impact-text">نبني مجتمعاً ثقافياً نابضاً يجمع المثقفين والمبدعين وعشاق الكلمة حول طاولة واحدة.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon"><i class="fa-solid fa-palette"></i></div>
+          <p class="impact-text">نُسهم في رفع الوعي الثقافي والفني من خلال أساليب مبتكرة تجمع الأدب والفنون البصرية والموسيقى، لتجعل الإبداع تجربة حية في متناول الجميع.</p>
+        </div>
+        <div class="impact-card">
+          <div class="impact-icon"><i class="fa-solid fa-handshake"></i></div>
+          <p class="impact-text">نُعزز شراكات استراتيجية مع الجهات الثقافية والتعليمية، لنكون حلقة وصل حقيقية في منظومة الأدب السعودي.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="initiatives">
+    <div class="wrap">
+      <h2 class="sec-title">مبادراتنا الثقافية</h2>
+      <div class="sec-line"></div>
+      <p class="sec-sub">مبادرات أطلقها مقهى ديسكفري لإثراء المشهد الثقافي</p>
+      <div class="init-grid">
+        <div class="init-card">
+          <div class="init-logo-wrap">
+            <img src="img/بين الامواج والمصانع.png" alt="مبادرة 1" onerror="this.style.visibility='hidden'"/>
+          </div>
+          <h4 class="init-name">مبادرة بين الأمواج والمصانع</h4>
+          <p class="init-desc"> مبادرة ثقافية في الجبيل تهدف إلى إبراز معالم وهوية المدينة من خلال تسليط الضوء على تميزها كمدينة تجمع بين البحر والصناعة، والتعريف بتراثها وتطورها عن طريق فعاليات ثقافية بطريقة مبسطة.</p>
+        </div>
+        <div class="init-card">
+          <div class="init-logo-wrap">
+            <img src="img/قصتي من الجبيل.png"مبادرة 2" onerror="this.style.visibility='hidden'"/>
+          </div>
+          <h4 class="init-name">مبادرة قصتي من الجبيل </h4>
+          <p class="init-desc"> مبادرة تهدف إلى إشراك الأطفال في كتابة قصص قصيرة عن مدينتهم، وإبراز الجبيل بعيونهم بأسلوب إبداعي وتضمينها في كتاب بعنوان قصتي من الجبيل.</p>
+        </div>
+        <div class="init-card">
+          <div class="init-logo-wrap">
+            <img src="initiative3.png" alt="مبادرة 3" onerror="this.style.visibility='hidden'"/>
+          </div>
+          <h4 class="init-name">[ اسم المبادرة الثالثة ]</h4>
+          <p class="init-desc">أضف وصفاً مختصراً عن هذه المبادرة وأهدافها وما تقدمه للمجتمع الثقافي.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="partners">
+    <div class="wrap">
+      <h2 class="sec-title">الجهات المشاركة</h2>
+      <div class="sec-line"></div>
+      <p class="sec-sub">الجهات والمؤسسات والأندية التي شاركتنا مسيرتنا الثقافية</p>
+    </div>
+    <div class="drag-outer" id="dragOuter">
+      <div class="drag-inner" id="dragInner"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="fg">
+        <div>
+          <img src="img/logo.png" alt="مقهى ديسكفري" class="f-logo"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+          <div class="f-logo-fb">مقهى ديسكفري</div>
+          <p class="f-p">فضاء ثقافي يجمع القهوة والكتاب والأدب.</p>
+        </div>
+        <div class="f-col">
+          <h5>روابط سريعة</h5>
+          <ul class="f-ul">
+            <li><a href="#about">عن مقهى ديسكفري</a></li>
+            <li><a href="#literary">الشريك الأدبي</a></li>
+            <li><a href="#events">الفعاليات</a></li>
+            <li><a href="#impact">الأثر</a></li>
+            <li><a href="#initiatives">المبادرات</a></li>
+            <li><a href="#partners">الشراكات</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h5>تواصل معنا</h5>
+          <div class="f-ci"><i class="fa-solid fa-envelope"></i><span>Discoveryjubail@gmail.com</span></div>
+          <div class="f-ci"><i class="fa-solid fa-location-dot"></i><span>مدينة الجبيل الصناعية</span></div>
+          <div class="f-soc">
+            <a href="https://x.com/Discovry_jubail" class="soc" title="إكس"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/discovery.jubail/" class="soc" title="إنستغرام"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="f-bot">
+        <p>جميع الحقوق محفوظة © <span id="yr"></span> لمقهى ديسكفري</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
